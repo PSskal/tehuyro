@@ -31,7 +31,7 @@ export default function Navbar() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7, ease: "easeOut" }}
         className={`fixed top-0 left-0 w-full z-50 transition-colors duration-300 ${
-          isScrolled
+          isScrolled || isOpen
             ? "bg-white shadow-md border-b border-[#BD9F37]/30"
             : "bg-transparent"
         }`}
